@@ -1,0 +1,8 @@
+Politica de vacaciones de la empresa Nautilus.
+Cada empleado tiene derecho a 15 dias de vacaciones pagadas al ano. Las vacaciones se solicitan con 30 dias de anticipacion al jefe directo.
+
+Politica de teletrabajo.
+El teletrabajo esta permitido hasta 3 dias por semana. El empleado debe estar conectado en el horario de 9:00 a 17:00 y usar la VPN corporativa.
+
+Politica de gastos de viaje.
+Los gastos de hospedaje tienen un limite de 80 dolares por noche. Las facturas deben entregarse dentro de los 5 dias posteriores al regreso del viaje.

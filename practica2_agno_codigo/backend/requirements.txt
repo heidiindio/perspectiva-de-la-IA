@@ -1,0 +1,13 @@
+agno
+openai
+fastapi
+uvicorn[standard]
+sqlalchemy
+psycopg[binary]
+pgvector
+pyjwt
+python-multipart
+ddgs
+duckduckgo-search
+pypdf
+python-dotenv
